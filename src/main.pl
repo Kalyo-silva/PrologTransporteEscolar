@@ -42,14 +42,7 @@ register_gas :-
     form_gas
     ; format('Não implementado~n').
 
-
+% Funcao para realizar o cálculo dos custos das rotas
 calculate :- 
     explain
     ; format('Não implementado~n').
-
-%run_case :-
-%  coletar_observacoes,
-%  ( meta(Result) ->
-%      explicar(Result),
-%      format("~nRESULTADO: ~w~n", [Result])
-%  ; format("~nNao foi possivel concluir a triagem. Revise as respostas.~n") ).
