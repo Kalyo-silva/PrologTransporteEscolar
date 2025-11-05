@@ -20,12 +20,8 @@ Este projeto tem por objetivo implementar, usando a linguagem Prolog, regras e o
    ?- ['src/main'].
    
    ?- start.
-  ```
 
 ## 👤 Contato
-
-Autor: Kalyo Silva
-
-GitHub: https://github.com/Kalyo-silva
-
-Email: seu-email@dominio.com
+- Autor: Kalyo Airan da Silva
+- GitHub: https://github.com/Kalyo-silva
+- Email: kalyo.silva@unidavi.edu.br
