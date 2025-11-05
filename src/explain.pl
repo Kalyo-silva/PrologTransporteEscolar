@@ -11,5 +11,5 @@ explain :-
     custoRota(Rota, Veiculo),
     custoPorKm(Rota, Veiculo),
     custoPorAluno(Rota, Veiculo),
-    eficienciaRota(Rota))),
-    format("---------~n~n").
+    eficienciaRota(Rota),
+    format("---------~n~n"))).
